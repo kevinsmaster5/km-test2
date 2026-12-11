@@ -33,7 +33,7 @@
     "@11ty/eleventy-img": "^7.1.1",
     "@11ty/eleventy-navigation": "^0.3.5",
     "@11ty/eleventy-plugin-rss": "^1.2.0",
-    "autoprefixer": "^10.4.20",
+    "autoprefixer": "^10.7.1",
     "chokidar-cli": "^3.0.0",
     "eleventy-plugin-svg-sprite": "^2.4.6",
     "esbuild": "0.25.0",
